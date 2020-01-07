@@ -1,0 +1,3 @@
+Rarity: Junk
+
+"Salvageable"
